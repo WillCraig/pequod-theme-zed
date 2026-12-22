@@ -1,0 +1,7 @@
+id = "pequod-themes"
+name = "Pequod Nautical Themes"
+version = "1.1.0"
+schema_version = 1
+authors = ["Will Craig"]
+description = "Moby-Dick nautical themes for Zed: Pequod Night, Nantucket Parchment and Ahab's Storm. Generated from the same palettes as the JetBrains themes."
+repository = "https://github.com/WillCraig/pequod-theme-zed"
