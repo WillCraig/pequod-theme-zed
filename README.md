@@ -10,6 +10,22 @@ Three Moby-Dick-inspired themes for the Zed editor — abyssal sea blues, storm 
 
 These are the Zed counterparts of the [JetBrains Pequod themes](https://github.com/WillCraig/pequod-theme) (see that repo for palette tables, contrast notes and the rendered preview). Every colour is generated from the same canonical palettes as the JetBrains themes, so the two ports cannot drift apart: every syntax colour is WCAG ≥ 7:1 against its editor background, tuned for real all-day coding.
 
+## Screenshots
+
+Real Zed 1.33 captures of all three variants, using the same small Rust project — project panel, tabs, git gutter, runnable indicator and terminal ANSI colours all on display.
+
+**Pequod Night**
+
+![Pequod Night in Zed](screenshots/pequod-night.png)
+
+**Nantucket Parchment**
+
+![Nantucket Parchment in Zed](screenshots/nantucket-parchment.png)
+
+**Ahab's Storm**
+
+![Ahab's Storm in Zed](screenshots/ahabs-storm.png)
+
 ## Install
 
 **From the Zed extension store:** Extensions (`zed: extensions`) → search “Pequod” → Install, then pick a variant in the theme selector (`zed: themes`).
